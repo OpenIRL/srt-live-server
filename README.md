@@ -1,5 +1,11 @@
 # SRT Live Server
 
+> [!WARNING]
+> **OUTDATED — no longer maintained.** This project is superseded by
+> [OpenIRL Relay](https://github.com/OpenIRL/openirl-relay) and receives no further updates or security fixes.
+>
+> Rebuilding the image fails: it builds against the current `OpenIRL/srt`, whose SRTLA option changed. Published images keep working.
+
 ## Overview
 
 SRT Live Server (sls) is a low latency streaming server that is using SRT (Secure Reliable Transport). This fork includes a secure REST API with authentication, SQLite database storage, and rate limiting for production use.
